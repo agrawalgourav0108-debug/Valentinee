@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Question</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #ffe6f0;
+        }
+        h1 {
+            color: #ff0066;
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        #yesBtn {
+            background-color: #ff66b2;
+            color: white;
+        }
+        #noBtn {
+            background-color: #cccccc;
+            color: black;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <h1>Will you be my Pussy cat 😸👀🫶🏻 for this Valentine?</h1>
+    <button id="yesBtn" onclick="alert('Yay! 😍')">YES</button>
+    <button id="noBtn">NO</button><script>
+    const noBtn = document.getElementById('noBtn');
+    noBtn.addEventListener('mouseover', () => {
+        const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+        const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+        noBtn.style.position = 'absolute';
+        noBtn.style.left = x + 'px';
+        noBtn.style.top = y + 'px';
+    });
+</script>
+
+</body>
+</html>
